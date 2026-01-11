@@ -1,0 +1,454 @@
+body{
+	font-family: "roboto", halvetica, Arial, sans-serif;
+	font-size: 14px;
+	line-height: 1.42857143;
+	color: #333333;
+	background-color: #fofofo;
+}
+#top{
+	background-color: #555555;
+	padding: 10px 0;
+}
+#top .offer{
+	color: #fff;
+
+}
+#top .offer{
+	text-transform: uppercase;
+
+}
+@media(max-width: 991px){
+	#top .offer{
+		margin-bottom: 10px;
+	}
+
+}
+@media(max-width: 991px){
+	#top {
+		font-size: 12px;
+		text-align: center;
+	}
+
+}
+
+#top a{
+	color: #fff;
+
+}
+#top ul.menu{
+	padding-top: 5px;
+	margin: 0;
+	text-align: right;
+	font-size: 12px;
+	list-style: none;
+
+}
+
+@media(max-width: 991){
+	#top ul.menu{
+		text-align: center;
+	}
+}
+#top ul.menu{
+	text-align: center;
+}
+#top ul.menu > li{
+	display: inline-block;
+
+}
+#top ul.menu > li a{
+	color: #eeeeee;
+}
+#top ul.menu > li + li:before{
+	content: "|\00a0";
+	padding: 0 5px;
+	color: #f7f7f7;
+
+
+}
+
+/*HEADER STYLE*/
+
+.navbar{
+	background: white;
+}
+.navbar-collapse .right{
+	float: right;
+}
+.navbar-brand{
+	float: left;
+	padding: 10px 15px;
+	font-size: 18px;
+	line-height: 20px;
+	height: 70px;
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus{
+	text-decoration: none;
+}
+.navbar ul.nav >li > a{
+	text-transform: uppercase;
+	font-weight: bold;
+	font-size: 14px;
+}
+
+.padding-nav{
+	padding-top: 10px;
+}
+.navbar ul.nav >li > a:hover{
+	background: #e7e7e7;
+}
+.btn-primary{
+	color: rgb(255, 255, 255,);
+	background-color: rgb(79, 191, 168);
+	border-color: rgb(65, 179, 156);
+}
+
+#search .navbar-form{
+	float: right;
+}
+#search{
+	clear: both;
+	border-top: solid 1px #9adacd;
+	text-align: right;
+}
+#search .navbar-form .input-group{
+	display: table;
+}
+#search .navbar-form .input-group .form-control{
+	width: 100%;
+
+}
+
+/*slider*/
+#slider{
+	margin-bottom: 40px;
+}
+/*Advantage tag*/
+/* General styling for the advantage section */
+#advantage {
+    background: #f9f9f9; /* Light gray background for the section */
+    padding: 40px 0; /* Added vertical spacing */
+}
+
+.box {
+    background: #fff; /* White background for each box */
+    margin: 0 0 30px; /* Spacing below each box */
+    border: solid 1px #e6e6e6; /* Light border around each box */
+    border-radius: 15px; /* Cool rounded corners */
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1); /* Added shadow for depth */
+    padding: 20px; /* Added padding inside each box */
+    text-align: center; /* Centered text */
+    transition: all 0.3s ease-in-out; /* Smooth hover effect */
+}
+
+/* Icon styling */
+#advantage .box .icon {
+    text-align: center;
+    font-size: 60px; /* Large icon size */
+    color: #28a745; /* Fresh green color for icons */
+    margin-bottom: 20px; /* Spacing below the icon */
+}
+
+/* Hover effect for box */
+.box:hover {
+    transform: translateY(-10px); /* Lift the box on hover */
+    box-shadow: 0 15px 20px rgba(0, 0, 0, 0.2); /* More intense shadow on hover */
+    border: solid 1px #28a745; /* Green border on hover */
+}
+
+/* Styling for headings */
+#advantage .box h3 a {
+    color: #333; /* Darker text for headings */
+    font-weight: bold; /* Bold headings */
+    text-transform: uppercase; /* Capitalize text */
+    font-size: 18px; /* Slightly larger font size */
+    text-decoration: none; /* Remove underline */
+    transition: color 0.2s ease-in-out; /* Smooth color transition */
+}
+
+/* Hover effect for headings */
+#advantage .box h3 a:hover {
+    color: #28a745; /* Green color on hover */
+}
+
+/* Paragraph styling */
+#advantage .box p {
+    color: #555; /* Medium-dark text color */
+    font-size: 14px; /* Normal paragraph size */
+    margin: 10px 0 0; /* Space above the text */
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+    #advantage {
+        padding: 20px 0; /* Reduce padding for smaller screens */
+    }
+    .box {
+        margin-bottom: 20px; /* Reduce space between boxes */
+    }
+    #advantage .box .icon {
+        font-size: 50px; /* Smaller icons on smaller screens */
+    }
+    #advantage .box h3 a {
+        font-size: 16px; /* Reduce heading size */
+    }
+}
+
+#hot h2{
+	text-transform: uppercase;
+	font-size: 36px;
+	color: #4993e4;
+	font-weight: 100;
+	text-align: center;
+
+}
+
+/*product*/
+#content {
+    padding: 20px 0;
+}
+.single {
+    padding: 15px;
+}
+#content .product {
+    background: #fff;
+    border: solid 1px #e6e6e6;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+}
+#content .product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+#content .product .text p.price {
+    font-size: 18px;
+    font-weight: 300;
+}
+#content .product .text h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+#content .product .text h3 a {
+    color: #555;
+    text-decoration: none;
+}
+#content .product .text h3 a:hover {
+    color: #28a745; /* Green hover effect */
+}
+#content .product .text .button .btn {
+    margin-bottom: 5px;
+    transition: background-color 0.3s ease-in-out;
+}
+#content .product .text .button .btn-primary:hover {
+    background-color: #28a745; /* Green hover background for buttons */
+    color: #fff;
+}
+
+/* product category */
+#content .panel.sidebar-menu{
+	box-sizing: border-box;
+	box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+#content .panel.sidebar-menu ul.nav.category-menu{
+	margin-bottom: 20px;
+}
+#content .panel.sidebar-menu ul.nav.category-menu li a{
+	text-transform: uppercase;
+	font-weight: bold;
+}
+#content .panel.sidebar-menu h3{
+	padding: 5px 0;
+	margin: 0;
+
+}
+
+
+/* Breadcrumb Section */
+
+/* Breadcrumb Section */
+.breadcrumb {
+    padding: 8px 15px;
+    margin-bottom: 20px;
+    background-color: #ffffff; /* Corrected to use proper hex value */
+    border-radius: 0;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.5);
+    border: 1px solid #ccc;  /* Add border for better visibility */
+    min-height: 40px;  /* Add some height to ensure visibility */
+}
+
+.breadcrumb > li + li:before {
+    content: ">\00a0";
+    color: #cccccc;
+}
+
+@media (max-width: 991px) {
+    .breadcrumb {
+        padding: 8px 0;
+        text-align: center;
+    }
+}
+
+
+.breadcrumb{
+	padding-left: 8px 15px;
+	margin-bottom: 20px;
+	background-color: ffffff;
+	border-radius: 0;
+	box-shadow: 0 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+.breadcrumb >li + li:before{
+	content: ">\00a0";
+	color: #cccccc;
+}
+
+@media(max-width: 991px){
+	.breadcrumb{
+		padding: 8px 0;
+		text-align: center;
+	}
+
+}
+/* shop product style */
+@media (max-width: 768px){
+	.center-responsive{
+		width: 70%;
+		margin: auto;
+	}
+}
+@media (max-width: 550px){
+	.center-responsive{
+		width: 70%;
+		margin: auto;
+	}
+}
+
+/* Details page styles */
+#content #productmain{
+	margin-bottom: 30px;
+}
+
+#content #productmain .price{
+	font-size: 30px;
+	font-weight: 300px;
+	text-align: center;
+	margin-top: 40px;
+
+}
+
+#content #mainimage{
+	box-shadow: 0 1px 5px rgba(0, 0, 0, 0.7);
+}
+
+#content .thumb a{
+	display: block;
+	box-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+	border: solid 2px transparent;
+}
+#content .headline{
+	height: 350px;
+
+}
+
+/*cart style*/
+#content #cart .table tbody tr td img{
+	width: 50px;
+}
+#content #cart .table tbody tr td input{
+	width: 40px;
+	text-align: right;
+}
+#content #cart .table tbody tr td{
+	vertical-align: middle;
+
+}
+#content #cart .table tfoot{
+	font-size: 18px;
+
+}
+.box .box-footer{
+	background: #f7f7f7;
+	margin: 30px, -20px -20px;
+	padding: 20px;
+	border-top: solid 1px #eeeeee;
+}
+.box .box-footer:before,
+.box .box-footer:after{
+content: " ";
+display: table;
+}
+.box .box-footer:after{
+	clear: both;
+}
+.box .box-header{
+	background: #f7f7f7;
+	margin: -20px;
+	padding: 20px;
+	border-bottom: solid 1px #eeeeee;
+}
+#content #order-summary table{
+	margin-top: 20px;
+
+}
+#content #order-summary table td{
+	color: #999999;
+}
+#content #order-summary table tr.total td, 
+#content #order-summary table tr.total th{
+	font-size: 18px;
+	color: #555555;
+	font-weight: 700;
+
+}
+
+/*footer*/
+/* Footer Section */
+#footer {
+	background: #4CAF50; /* Agricultural green color */
+	color: white;
+	padding: 30px 0;
+}
+#footer ul a {
+	color: white;
+	text-decoration: none;
+}
+#footer ul a:hover {
+	color: #f1f1f1; /* Slightly lighter white on hover */
+}
+#footer .social {
+	text-align: left;
+}
+#footer .social a {
+	margin: 0 10px 0 0;
+	color: white; /* White icons */
+	display: inline-block;
+	width: 35px;
+	height: 35px;
+	border-radius: 50%;
+	line-height: 35px;
+	font-size: 18px;
+	text-align: center;
+	transition: background-color 0.3s ease;
+	background-color: #333; /* Darker background for icons */
+}
+#footer .social a:hover {
+	background-color: #fff; /* Change to white */
+	color: #4CAF50; /* Change icon color to green */
+}
+
+/* Copyright Section */
+#copyright {
+	background: #333; /* Dark background */
+	color: #ccc; /* Light gray text */
+	padding: 20px;
+	font-size: 12px;
+}
+#copyright p {
+	margin: 0;
+}
+
